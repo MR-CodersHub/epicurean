@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    /* --- Light Theme Tokens --- */
+    --background: 34 40% 98%;    /* Cream / Soft Off-White */
+    --foreground: 240 10% 4%;    /* Dark Obsidian / Charcoal */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 4%;
+    --primary: 24 54% 18%;       /* Luxury Burnt Umber */
+    --primary-foreground: 34 40% 98%;
+    --secondary: 30 15% 94%;     /* Soft Warm Neutral Taupe */
+    --secondary-foreground: 240 10% 4%;
+    --muted: 30 12% 90%;
+    --muted-foreground: 240 4% 46%;
+    --accent: 32 75% 45%;        /* Deep Ochre Accent Golden Amber */
+    --accent-foreground: 34 40% 98%;
+    --border: 240 6% 90%;
+    --radius: 0.5rem;            /* 8px Base Grid Scale Radius */
+    --navbar-height: 72px;
+  }
+
+  .dark {
+    color-scheme: dark;
+    /* --- Dark Theme Tokens --- */
+    --background: 240 10% 4%;    /* Luxury Deep Charcoal */
+    --foreground: 34 40% 98%;    /* Cream */
+    --card: 240 10% 7%;
+    --card-foreground: 34 40% 98%;
+    --popover: 240 10% 6%;
+    --popover-foreground: 34 40% 98%;
+    --primary: 34 40% 98%;       /* Balanced contrast swap */
+    --primary-foreground: 240 10% 4%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 34 40% 98%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 32 80% 55%;
+    --accent-foreground: 240 10% 4%;
+    --border: 240 4% 16%;
+  }
+
+  body {
+    @apply bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300;
+  }
+
+  /* Prevent flex/grid item horizontal overflow */
+  .grid > *,
+  .flex > * {
+    min-width: 0;
+  }
+  
+  /* Prevent long text strings from breaking layout on small screens */
+  h1, h2, h3, h4, h5, h6, p, span {
+    overflow-wrap: break-word;
+    word-break: break-word;
+    hyphens: auto;
+  }
+}
+
+@layer components {
+  /* --- Reusable Standard Component Classes --- */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-md px-6 py-3 text-sm font-medium transition-all duration-200 transform active:scale-95 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[hsl(var(--accent))];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-md px-6 py-3 text-sm font-medium transition-all duration-200 transform active:scale-95 bg-[hsl(var(--secondary))] text-[hsl(var(--secondary-foreground))] hover:bg-opacity-80 focus:outline-none;
+  }
+
+  .input-field {
+    @apply w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--card))] px-4 py-3 text-sm text-[hsl(var(--foreground))] placeholder-[hsl(var(--muted-foreground))] transition-all focus:border-[hsl(var(--accent))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--accent))/20] invalid:border-red-500 aria-[invalid=true]:border-red-500;
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-[hsl(var(--muted))] rounded;
+  }
+}
+
+/* ============================================================
+   NAVBAR CORE — Fixed positioning & consistent height
+   ============================================================ */
+
+#site-header {
+  will-change: box-shadow, background-color;
+}
+
+/* Scroll-enhanced shadow state (class added by JS on scroll > 10px) */
+#site-header.nav-scrolled {
+  box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.12), 0 2px 8px -2px rgba(0, 0, 0, 0.08);
+  background-color: hsl(var(--background) / 0.97);
+}
+
+.dark #site-header.nav-scrolled {
+  box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.5), 0 2px 8px -2px rgba(0, 0, 0, 0.3);
+  background-color: hsl(var(--background) / 0.97);
+}
+
+/* Spacer always matches navbar height */
+#navbar-spacer {
+  height: var(--navbar-height);
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   MOBILE BRAND LOGO — 360px screen safety
+   ============================================================ */
+
+.navbar-brand {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Always show brand text from 360px up (below that it just shows the icon) */
+@media (min-width: 360px) {
+  .navbar-brand .brand-text {
+    display: inline !important;
+  }
+}
+
+/* On very small screens (< 360px), hide brand text to prevent overflow */
+@media (max-width: 359px) {
+  .navbar-brand .brand-text {
+    display: none !important;
+  }
+}
+
+/* ============================================================
+   RTL MODE — Navbar alignment corrections
+   ============================================================ */
+
+/* Flip the main flex row of the header inner container */
+[dir="rtl"] #site-header .flex.justify-between {
+  /* Let native RTL handle flex layout */
+}
+
+/* Desktop nav: flip gap direction for RTL */
+[dir="rtl"] #site-header .navbar-nav {
+  /* Let native RTL handle flex layout */
+}
+
+/* Right actions group: reverse order in RTL */
+[dir="rtl"] #site-header .navbar-actions {
+  /* Let native RTL handle flex layout */
+}
+
+/* Mobile menu links: right-align text in RTL */
+[dir="rtl"] #mobile-menu a {
+  text-align: right;
+}
+
+/* RTL icon flip for the bidirectional toggle icon */
+[dir="rtl"] #rtl-toggle svg {
+  transform: scaleX(-1);
+}
+
+/* ============================================================
+   RTL — General utilities
+   ============================================================ */
+
+/* Flip directional icons in RTL context */
+[dir="rtl"] .translate-icon-flip {
+  transform: scaleX(-1);
+}
+
+/* RTL logical spacing override for Tailwind space-x utilities */
+[dir="rtl"] .space-x-1 > * + *,
+[dir="rtl"] .space-x-2 > * + *,
+[dir="rtl"] .space-x-3 > * + *,
+[dir="rtl"] .space-x-4 > * + *,
+[dir="rtl"] .space-x-6 > * + * {
+  margin-right: inherit;
+  margin-left: 0;
+}
+
+/* Flip hover translate for footer links in RTL */
+[dir="rtl"] .hover\:translate-x-1:hover {
+  --tw-translate-x: -0.25rem;
+}

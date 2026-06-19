@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Epicurean | Elite In-Home Culinary Experiences</title>
+  <link rel="icon" type="image/png" href="./assets/images/brand-logo.png">
+  <!-- Google Fonts Connection -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS Core Framework CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- ========================================== -->
+  <!-- 🧭 GLOBAL NAVIGATION ARCHITECTURE          -->
+  <!-- ========================================== -->
+  <div id="navbar"></div>
+
+  <!-- ========================================== -->
+  <!-- 🏢 MAIN LAYOUT: THE 5 REQUIRED SECTIONS   -->
+  <!-- ========================================== -->
+  <main id="main-content">
+
+    <!-- 1️⃣ SECTION: HERO AMBIANCE MATRIX -->
+    <section class="relative overflow-hidden py-20 lg:py-32" aria-labelledby="sec1-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-8 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <span class="text-sm font-semibold tracking-widest text-[hsl(var(--accent))] uppercase block">Private Chef in Bengaluru</span>
+            <h1 id="sec1-title" class="font-serif text-3xl font-bold tracking-tight text-[hsl(var(--foreground))] sm:text-5xl lg:text-6xl leading-tight">
+              Book a Private Chef for a Unique In-Home Dining Experience
+            </h1>
+            <p class="text-base text-[hsl(var(--muted-foreground))] max-w-xl leading-relaxed">
+              Choose your menu, chef, date, and dining style. Our elite private chefs design, prepare, and plate luxury custom menus right inside your home.
+            </p>
+            <div class="flex flex-col sm:flex-row flex-wrap gap-4 pt-2">
+              <a href="pages/booking.html" class="inline-flex w-full sm:w-auto items-center justify-center rounded-md bg-[hsl(var(--accent))] text-[hsl(var(--accent-foreground))] px-8 py-4 text-sm font-semibold shadow-md hover:opacity-90 transition-all transform active:scale-95">Book Consultation</a>
+              <a href="#services" class="inline-flex w-full sm:w-auto items-center justify-center rounded-md bg-[hsl(var(--secondary))] text-[hsl(var(--foreground))] px-8 py-4 text-sm font-semibold shadow-md hover:bg-[hsl(var(--accent))] hover:text-white transition-all transform active:scale-95">View Experiences</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="aspect-[4/3] w-full rounded-2xl bg-[hsl(var(--secondary))] overflow-hidden shadow-2xl relative group">
+              <div class="skeleton absolute inset-0 w-full h-full z-0 opacity-30"></div>
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" 
+                   alt="Private chef carefully garnishing an artisanal multi-course meal element" 
+                   class="object-cover w-full h-full relative z-10 transition-transform duration-700 group-hover:scale-105" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2️⃣ SECTION: THE CONCEPT & BRAND VALUES -->
+    <section class="py-20 border-t border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/10" aria-labelledby="sec2-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+          <div class="space-y-4">
+            <span class="text-xs font-bold tracking-widest text-[hsl(var(--accent))] uppercase block">01 / Elite Talent</span>
+            <h2 id="sec2-title" class="font-serif text-2xl font-bold">Private Chefs</h2>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Handpicked, Michelin-trained culinary professionals dedicated to crafting exceptional bespoke menus for you and your guests.</p>
+          </div>
+          <div class="space-y-4">
+            <span class="text-xs font-bold tracking-widest text-[hsl(var(--accent))] uppercase block">02 / Seamless Execution</span>
+            <h3 class="font-serif text-2xl font-bold">In-Home Dining</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">We transform your dining room into a private restaurant. Enjoy complete privacy without the noise of crowded upscale venues.</p>
+          </div>
+          <div class="space-y-4">
+            <span class="text-xs font-bold tracking-widest text-[hsl(var(--accent))] uppercase block">03 / Uncompromising Quality</span>
+            <h3 class="font-serif text-2xl font-bold">Fine Dining Experiences</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">From curated ingredient sourcing to flawless table staging and post-event cleanup, we deliver a flawless five-star service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS SECTION -->
+    <section class="py-12 border-t border-[hsl(var(--border))] bg-[hsl(var(--card))]">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 gap-8 md:grid-cols-4 text-center divide-x divide-[hsl(var(--border))]">
+          <div class="space-y-2">
+            <p class="text-4xl font-serif font-bold text-[hsl(var(--accent))]">5,000+</p>
+            <p class="text-xs font-semibold tracking-wider text-[hsl(var(--muted-foreground))] uppercase">Guests Served</p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-4xl font-serif font-bold text-[hsl(var(--accent))]">800+</p>
+            <p class="text-xs font-semibold tracking-wider text-[hsl(var(--muted-foreground))] uppercase">Events Hosted</p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-4xl font-serif font-bold text-[hsl(var(--accent))]">12+</p>
+            <p class="text-xs font-semibold tracking-wider text-[hsl(var(--muted-foreground))] uppercase">Available Cuisines</p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-4xl font-serif font-bold text-[hsl(var(--accent))]">4.9/5</p>
+            <p class="text-xs font-semibold tracking-wider text-[hsl(var(--muted-foreground))] uppercase">Customer Ratings</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="py-20 border-t border-[hsl(var(--border))] bg-[hsl(var(--background))]" aria-labelledby="how-it-works-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <span class="text-xs font-bold tracking-widest text-[hsl(var(--accent))] uppercase block">The Process</span>
+          <h2 id="how-it-works-title" class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">How It Works</h2>
+          <p class="text-sm text-[hsl(var(--muted-foreground))]">A seamless experience from booking to dining.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <!-- Step 1 -->
+          <div class="text-center space-y-4">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--secondary))] text-2xl font-serif font-bold text-[hsl(var(--accent))]">1</div>
+            <h3 class="font-serif text-xl font-bold">Choose Your Menu</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Select from our curated menus or request a fully bespoke culinary experience tailored to your palate.</p>
+          </div>
+          <!-- Step 2 -->
+          <div class="text-center space-y-4">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--secondary))] text-2xl font-serif font-bold text-[hsl(var(--accent))]">2</div>
+            <h3 class="font-serif text-xl font-bold">Select Your Chef</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Match with an elite private chef in Bengaluru whose expertise aligns perfectly with your chosen cuisine.</p>
+          </div>
+          <!-- Step 3 -->
+          <div class="text-center space-y-4">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--secondary))] text-2xl font-serif font-bold text-[hsl(var(--accent))]">3</div>
+            <h3 class="font-serif text-xl font-bold">We Prep & Cook</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Your chef arrives with fresh, premium ingredients, preparing everything flawlessly in your home kitchen.</p>
+          </div>
+          <!-- Step 4 -->
+          <div class="text-center space-y-4">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--secondary))] text-2xl font-serif font-bold text-[hsl(var(--accent))]">4</div>
+            <h3 class="font-serif text-xl font-bold">You Enjoy</h3>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Sit back, host your guests, and savor a Michelin-level dining experience while we handle the cleanup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ SECTION: MAIN SERVICES SHOWCASE GRID -->
+    <section id="services" class="py-20 border-t border-[hsl(var(--border))]" aria-labelledby="sec3-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 id="sec3-title" class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Dining Packages</h2>
+          <p class="text-sm text-[hsl(var(--muted-foreground))]">Standardized execution models designed around diverse in-home dining needs.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+          <!-- Service 1 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm flex flex-col justify-between group">
+            <div class="p-6 space-y-4">
+              <div class="h-12 w-12 rounded-lg bg-[hsl(var(--secondary))] flex items-center justify-center text-[hsl(var(--accent))] font-bold font-serif text-xl">A</div>
+              <h3 class="font-serif text-xl font-bold">Intimate Tasting Menus</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">A structured 5 to 7 course gastronomic itinerary complete with tailored vintage cellar or custom non-alcoholic fluid parings.</p>
+            </div>
+            <div class="p-6 pt-0">
+              <a href="pages/service-details.html" class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))] hover:underline">Explore Structural Architecture &rarr;</a>
+            </div>
+          </article>
+          <!-- Service 2 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm flex flex-col justify-between group">
+            <div class="p-6 space-y-4">
+              <div class="h-12 w-12 rounded-lg bg-[hsl(var(--secondary))] flex items-center justify-center text-[hsl(var(--accent))] font-bold font-serif text-xl">B</div>
+              <h3 class="font-serif text-xl font-bold">Bespoke Fine Micro-Events</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">High-end passed culinary canapés, refined station setups, and customized structural small plates for premium residential social gatherings.</p>
+            </div>
+            <div class="p-6 pt-0">
+              <a href="pages/service-details.html" class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))] hover:underline">Explore Structural Architecture &rarr;</a>
+            </div>
+          </article>
+          <!-- Service 3 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm flex flex-col justify-between group">
+            <div class="p-6 space-y-4">
+              <div class="h-12 w-12 rounded-lg bg-[hsl(var(--secondary))] flex items-center justify-center text-[hsl(var(--accent))] font-bold font-serif text-xl">C</div>
+              <h3 class="font-serif text-xl font-bold">Weekly Architectural Meal Prep</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">A premium service model where an elite culinarian visits your home weekly to flash-prepare clean, custom-scaled nutritional regimes.</p>
+            </div>
+            <div class="p-6 pt-0">
+              <a href="pages/service-details.html" class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))] hover:underline">Explore Structural Architecture &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED CHEFS SECTION -->
+    <section class="py-20 border-t border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/10" aria-labelledby="chefs-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 id="chefs-title" class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Featured Private Chefs</h2>
+          <p class="text-sm text-[hsl(var(--muted-foreground))]">Meet the culinary masters bringing fine dining into your home.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Chef 1 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm group">
+            <div class="aspect-square w-full bg-[hsl(var(--secondary))] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="Chef Arun" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" />
+            </div>
+            <div class="p-6 space-y-2 text-center">
+              <h3 class="font-serif text-xl font-bold">Chef Arun M.</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))]">Modern Indian & Pan-Asian</p>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed pt-2">Former executive chef specializing in progressive Indian gastronomy and Asian fusion.</p>
+            </div>
+          </article>
+          <!-- Chef 2 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm group">
+            <div class="aspect-square w-full bg-[hsl(var(--secondary))] overflow-hidden">
+              <img src="assets/images/chef-elena.jpg" alt="Chef Elena" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" />
+            </div>
+            <div class="p-6 space-y-2 text-center">
+              <h3 class="font-serif text-xl font-bold">Chef Elena R.</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))]">French Mediterranean</p>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed pt-2">Classically trained in Paris, bringing elegant coastal European flavors to your table.</p>
+            </div>
+          </article>
+          <!-- Chef 3 -->
+          <article class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl overflow-hidden shadow-sm group">
+            <div class="aspect-square w-full bg-[hsl(var(--secondary))] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=600&q=80" alt="Chef Vikram" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" />
+            </div>
+            <div class="p-6 space-y-2 text-center">
+              <h3 class="font-serif text-xl font-bold">Chef Vikram S.</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--accent))]">Artisanal Vegan & Health</p>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed pt-2">Expert in biodynamic, plant-based fine dining without sacrificing culinary depth.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR CUISINES SECTION -->
+    <section class="py-20 border-t border-[hsl(var(--border))] bg-[hsl(var(--card))]" aria-labelledby="cuisines-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 id="cuisines-title" class="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Popular Cuisines</h2>
+          <p class="text-sm text-[hsl(var(--muted-foreground))]">Explore our most requested culinary styles.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="group relative overflow-hidden rounded-xl aspect-[4/5] bg-[hsl(var(--secondary))] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80" alt="Modern Indian" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6">
+              <h3 class="font-serif text-xl font-bold text-white relative z-10">Modern Indian</h3>
+            </div>
+          </div>
+          <div class="group relative overflow-hidden rounded-xl aspect-[4/5] bg-[hsl(var(--secondary))] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1498579150354-977475b7ea0b?auto=format&fit=crop&w=600&q=80" alt="Italian Classico" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6">
+              <h3 class="font-serif text-xl font-bold text-white relative z-10">Italian Classico</h3>
+            </div>
+          </div>
+          <div class="group relative overflow-hidden rounded-xl aspect-[4/5] bg-[hsl(var(--secondary))] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80" alt="Sushi & Omakase" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6">
+              <h3 class="font-serif text-xl font-bold text-white relative z-10">Sushi & Omakase</h3>
+            </div>
+          </div>
+          <div class="group relative overflow-hidden rounded-xl aspect-[4/5] bg-[hsl(var(--secondary))] cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="French Bistro" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-6">
+              <h3 class="font-serif text-xl font-bold text-white relative z-10">French Bistro</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ SECTION: THE SOCIAL proof / TESTIMONIAL MATRIX -->
+    <section class="py-20 border-t border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/20" aria-labelledby="sec4-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-4 space-y-4">
+            <span class="text-xs font-bold tracking-widest text-[hsl(var(--accent))] uppercase block">Verified Encounters</span>
+            <h2 id="sec4-title" class="font-serif text-3xl font-bold">What Our Patrons Say</h2>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Read authentic feedback from Bengaluru residents who have transformed their homes into fine dining venues.</p>
+          </div>
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <blockquote class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] p-6 rounded-xl shadow-sm flex flex-col justify-between gap-6">
+              <p class="text-sm text-[hsl(var(--muted-foreground))] italic leading-relaxed text-start">"The entire booking process was incredibly seamless. Selecting the menu and having Chef Arun take over our kitchen felt like magic. We just sat back and enjoyed a flawless 5-course dinner."</p>
+              <cite class="not-italic text-xs font-bold uppercase tracking-wider block text-[hsl(var(--foreground))] border-t border-[hsl(var(--border))] pt-4 text-start">— Priya S., Indiranagar</cite>
+            </blockquote>
+            <blockquote class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] p-6 rounded-xl shadow-sm flex flex-col justify-between gap-6">
+              <p class="text-sm text-[hsl(var(--muted-foreground))] italic leading-relaxed text-start">"An absolute game-changer for hosting. Chef Elena prepared a stunning Mediterranean spread right in our home. From the pristine ingredient sourcing to the spotless post-event cleanup, it was pure luxury."</p>
+              <cite class="not-italic text-xs font-bold uppercase tracking-wider block text-[hsl(var(--foreground))] border-t border-[hsl(var(--border))] pt-4 text-start">— Rohan K., Koramangala</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5️⃣ SECTION: PERSUASIVE INLINE CTA BANNER -->
+    <section class="py-16 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] relative overflow-hidden" aria-labelledby="sec5-title">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,hsl(var(--accent))/10,transparent_50%)]"></div>
+      <div class="mx-auto max-w-5xl px-4 text-center space-y-6 relative z-10">
+        <h2 id="sec5-title" class="font-serif text-3xl font-bold sm:text-5xl">Ready to engineer an unforgettable evening?</h2>
+        <p class="text-sm max-w-2xl mx-auto opacity-80 leading-relaxed">Connect directly with our master operations desk to outline your kitchen configuration metrics, check seasonal item calendars, and anchor your target date slot.</p>
+        <div class="pt-2">
+          <a href="pages/booking.html" class="inline-flex w-full sm:w-auto items-center justify-center rounded-md bg-[hsl(var(--accent))] text-[hsl(var(--accent-foreground))] px-8 py-4 text-sm font-semibold shadow-md hover:opacity-90 transition-all transform active:scale-95">Initiate Consultation Intake &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- 📝 GLOBAL COMPLIANCE FOOTER                -->
+  <!-- ========================================== -->
+  <div id="footer"></div>
+
+  <!-- Global Business Operations Engine Hooks -->
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

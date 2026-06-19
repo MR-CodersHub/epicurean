@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Engineering & Sales | Epicurean Platform</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ HERO COMMUNICATE TITLE BANNER -->
+    <section class="py-20 bg-[hsl(var(--secondary))]/10 text-center" aria-labelledby="contact-title">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-4">
+        <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">// DISPATCH INTAKE DESK</span>
+        <h1 id="contact-title" class="font-serif text-4xl font-bold sm:text-6xl">Connect With Our Architects.</h1>
+        <p class="text-sm text-[hsl(var(--muted-foreground))] max-w-xl mx-auto font-sans leading-relaxed">
+          Initiate system clearance profiles, resolve API dashboard questions, or connect with our specialized global sommelier logistics desk.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2️⃣ INTERACTIVE DUAL COMMUNICATIONS GRID FORM -->
+    <section class="py-16" aria-label="Communications Intake Interface">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
+          
+          <!-- Column A: Context Vectors and Metrics -->
+          <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-2">
+              <h3 class="font-serif text-2xl font-bold">Direct Response Matrix</h3>
+              <p class="text-xs text-[hsl(var(--muted-foreground))] leading-relaxed">Our infrastructure operators monitor queues constantly to maintain strict response parameters.</p>
+            </div>
+            
+            <div class="space-y-6">
+              <div class="flex gap-4 border border-[hsl(var(--border))] rounded-lg p-4 bg-[hsl(var(--card))]">
+                <div class="text-[hsl(var(--accent))] font-bold font-mono">ENGR</div>
+                <div class="text-xs space-y-1">
+                  <p class="font-bold">System Architecture Core Support</p>
+                  <p class="text-[hsl(var(--muted-foreground))]">architecture@epicurean.io</p>
+                  <p class="text-[hsl(var(--accent))] font-mono">SLA: &lt; 2 Hours</p>
+                </div>
+              </div>
+              <div class="flex gap-4 border border-[hsl(var(--border))] rounded-lg p-4 bg-[hsl(var(--card))]">
+                <div class="text-[hsl(var(--accent))] font-bold font-mono">DESK</div>
+                <div class="text-xs space-y-1">
+                  <p class="font-bold">Elite Concierge Operations</p>
+                  <p class="text-[hsl(var(--muted-foreground))]">desk@epicurean.io</p>
+                  <p class="text-[hsl(var(--accent))] font-mono">SLA: Immediate for Active Accounts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column B: The Actual Semantic Form Assembly -->
+          <div class="lg:col-span-7 bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl p-8 shadow-sm">
+            <form id="contact-dispatch-form" class="space-y-6" onsubmit="event.preventDefault();">
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                <div class="space-y-2">
+                  <label class="text-xs font-mono font-bold uppercase text-[hsl(var(--muted-foreground))]" for="contact-name">Identity Token (Name)</label>
+                  <input type="text" id="contact-name" required placeholder="Jane Doe" class="w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-4 py-3 text-xs focus:outline-none focus:border-[hsl(var(--accent))] text-[hsl(var(--foreground))]">
+                </div>
+                <div class="space-y-2">
+                  <label class="text-xs font-mono font-bold uppercase text-[hsl(var(--muted-foreground))]" for="contact-email">Routing Endpoint (Email)</label>
+                  <input type="email" id="contact-email" required placeholder="jane@estate.com" class="w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-4 py-3 text-xs focus:outline-none focus:border-[hsl(var(--accent))] text-[hsl(var(--foreground))]">
+                </div>
+              </div>
+              
+              <div class="space-y-2">
+                <label class="text-xs font-mono font-bold uppercase text-[hsl(var(--muted-foreground))]" for="contact-tier">Context Parameter</label>
+                <select id="contact-tier" class="w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-4 py-3 text-xs focus:outline-none focus:border-[hsl(var(--accent))] text-[hsl(var(--foreground))]">
+                  <option>Enterprise Platform License Inquiry</option>
+                  <option>Individual Private Chef Allocation Token</option>
+                  <option>API Integration Sandbox Issue</option>
+                  <option>Allergen Profile Modification Request</option>
+                </select>
+              </div>
+
+              <div class="space-y-2">
+                <label class="text-xs font-mono font-bold uppercase text-[hsl(var(--muted-foreground))]" for="contact-payload">Message Payload (Details)</label>
+                <textarea id="contact-payload" rows="4" required placeholder="Specify your properties, staging parameters, or integration challenges..." class="w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-4 py-3 text-xs focus:outline-none focus:border-[hsl(var(--accent))] text-[hsl(var(--foreground))]"></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary w-full py-4 text-xs tracking-wider uppercase">Transmit Queue Payload &rarr;</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ REGIONAL COVERAGE NETWORK CAPABILITIES -->
+    <section class="py-16 border-t border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/20" aria-labelledby="network-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center space-y-8">
+        <div class="max-w-2xl mx-auto space-y-2">
+          <h2 id="network-title" class="font-serif text-2xl font-bold">Operational Cluster Locations</h2>
+          <p class="text-xs text-[hsl(var(--muted-foreground))]">Our master networks maintain physical logistics nodes within key global sectors to execute culinary staging events cleanly.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-4 font-mono text-xs text-[hsl(var(--muted-foreground))]">
+          <div class="p-4 border border-[hsl(var(--border))] rounded bg-[hsl(var(--card))] text-[hsl(var(--foreground))] font-bold">Chennai Metropolitan</div>
+          <div class="p-4 border border-[hsl(var(--border))] rounded bg-[hsl(var(--card))]">London Central</div>
+          <div class="p-4 border border-[hsl(var(--border))] rounded bg-[hsl(var(--card))]">New York Hub</div>
+          <div class="p-4 border border-[hsl(var(--border))] rounded bg-[hsl(var(--card))]">Singapore Central</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ INTERACTIVE FREQUENTLY RESOLVED ARCHIVES -->
+    <section class="py-20 border-t border-[hsl(var(--border))]" aria-labelledby="faq-title">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12">
+        <h2 id="faq-title" class="font-serif text-3xl font-bold text-center">Frequently Resolved Parameters</h2>
+        <div class="space-y-6">
+          <div class="border-b border-[hsl(var(--border))] pb-4 space-y-2">
+            <h4 class="text-sm font-bold">How are private chef security levels validated?</h4>
+            <p class="text-xs text-[hsl(var(--muted-foreground))] leading-relaxed">Every operator enters our ecosystem via multi-stage background screenings, identity validations, and property liability protection coverage pools.</p>
+          </div>
+          <div class="border-b border-[hsl(var(--border))] pb-4 space-y-2">
+            <h4 class="text-sm font-bold">Can the custom software map dynamic kitchen setups?</h4>
+            <p class="text-xs text-[hsl(var(--muted-foreground))] leading-relaxed">Yes. Our dynamic intake matrix documents your specific range model, venting capacities, and configuration boundaries, automatically scaling menu vectors to fit perfectly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5️⃣ BOTTOM ESCALATION BRIDGE -->
+    <section class="py-16 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] text-center">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <h3 class="font-serif text-2xl font-bold">Immediate High-Profile Critical Escalation?</h3>
+        <p class="text-xs opacity-80 max-w-md mx-auto">Active enterprise clients can bypass standard forms by authenticating directly into their dedicated cloud management channel.</p>
+        <div class="pt-2">
+          <a href="home-saas.html" class="inline-flex items-center justify-center rounded-md bg-[hsl(var(--accent))] text-white px-6 py-3 text-xs font-mono font-bold uppercase tracking-wider shadow-md hover:opacity-90">Open System Shell Nodes</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Log Deep Dive | Epicurean Platform</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ EDITORIAL META HERO METADATA LAYER -->
+    <section class="py-16 bg-[hsl(var(--secondary))]/10 border-b border-[hsl(var(--border))]" aria-labelledby="article-title">
+      <div class="mx-auto max-w-4xl px-4 space-y-4 text-center sm:text-left sm:flex sm:items-center sm:justify-between sm:gap-8">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono font-bold text-[hsl(var(--accent))] tracking-widest uppercase block">// ARCHITECTURE LOG #204</span>
+          <h1 id="article-title" class="font-serif text-3xl font-bold sm:text-4xl text-[hsl(var(--foreground))]">
+             Mitigating Latency Vectors in High-Volume Allergen Matching Databases.</h1>
+          <div class="flex justify-center sm:justify-start gap-4 font-mono text-[11px] text-[hsl(var(--muted-foreground))]">
+            <span>Published: March 14, 2026</span>
+            <span>&bull;</span>
+            <span>By Infrastructure Team</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2️⃣ ARTICLE BODY CONTENT ACCORDION WRAPPER -->
+    <section class="py-12" aria-label="Article Narrative Body">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Main Article Block -->
+        <article class="lg:col-span-8 text-xs font-sans text-[hsl(var(--muted-foreground))] leading-relaxed space-y-6">
+          <p class="text-sm font-serif text-[hsl(var(--foreground))] italic leading-relaxed">
+         Analyzing code configurations that cut search response structures beneath 4.2ms thresholds to protect client dietary bounds perfectly.
+          </p>
+          <h3 class="font-serif text-lg font-bold text-[hsl(var(--foreground))]">I. Resolving Spatial Thermal Variances</h3>
+          <p>
+         Cross-referencing multiple global supplier code repositories to isolate stable module versions that do not contain deprecated or shadowed functions for core ingredient identification.  
+          </p>
+          <div class="bg-[hsl(var(--secondary))]/20 p-4 border border-[hsl(var(--border))] rounded font-mono text-[11px] text-[hsl(var(--foreground))] space-y-1">
+            <p class="font-bold text-[hsl(var(--accent))]">// Example API Environment Config Matrix</p>
+            <p>{ "allergen_scan_engine": "v3.11_stable", "latency_ms_target": 4.2, "cross_ref_repo_count": 14 }</p>
+          </div>
+          <p>
+         This optimization is crucial for our peer-to-peer logistics engine, which relies on shared chef time and distributed inventory pools to fulfill requests instantly without maintaining central depots of perishable components.
+          </p>
+        </article>
+
+        <!-- 3️⃣ SIDEBAR CONTEXT CAPABILITIES ADJACENT NODE -->
+        <aside class="lg:col-span-4 bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-lg p-5 space-y-6">
+          <div class="space-y-2">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-[hsl(var(--foreground))]">Core Architecture Categories</h4>
+            <div class="flex flex-wrap gap-2 text-[10px] font-mono">
+              <span class="bg-[hsl(var(--secondary))] px-2.5 py-1 rounded">Logistics Loops</span>
+              <span class="bg-[hsl(var(--secondary))] px-2.5 py-1 rounded">Thermal Staging</span>
+              <span class="bg-[hsl(var(--secondary))] px-2.5 py-1 rounded">API Integration</span>
+            </div>
+          </div>
+          <hr class="border-[hsl(var(--border))]">
+          <div class="space-y-3">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-[hsl(var(--foreground))]">Recent Telemetry Entries</h4>
+            <ul class="text-[11px] font-mono space-y-2 text-[hsl(var(--muted-foreground))]">
+              <li><a href="#" class="hover:text-[hsl(var(--accent))] block">&rarr; Securing Perishable Assets</a></li>
+              <li><a href="#" class="hover:text-[hsl(var(--accent))] block">&rarr; Sommelier Routing Specs</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4️⃣ INTERACTIVE SHARE LAYER AND NEWSLETTER BOUNDS -->
+    <section class="py-12 border-t border-b border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/20" aria-label="Log Distribution Channel">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="space-y-1 text-center sm:text-left">
+          <h4 class="text-sm font-bold">Synchronize Corporate Telemetry</h4>
+          <p class="text-xs text-[hsl(var(--muted-foreground))]">Receive weekly engineering documentation updates straight from our operations desk.</p>
+        </div>
+        <form class="flex w-full max-w-xs gap-2" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="operator@network.com" required class="flex-1 rounded border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3 py-2 text-xs focus:outline-none focus:border-[hsl(var(--accent))]">
+          <button type="submit" class="btn-primary px-4 py-2 text-xs uppercase font-mono font-bold">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5️⃣ DISPATCH NAVIGATION LINK BOUNDS -->
+    <section class="py-16 text-center">
+      <div class="mx-auto max-w-2xl px-4 space-y-4">
+        <h4 class="font-serif text-xl font-bold">Finished Browsing Technical Infrastructure?</h4>
+        <p class="text-xs text-[hsl(var(--muted-foreground))]">Step back out into our full archive logs view or initialize a clean dining session setup instantly.</p>
+        <div class="pt-2 flex justify-center gap-4 text-xs font-mono font-bold uppercase">
+          <a href="blog.html" class="text-[hsl(var(--muted-foreground))] hover:text-[hsl(var(--foreground))]">&larr; Return to Logs</a>
+          <span class="text-[hsl(var(--border))]">|</span>
+          <a href="booking.html" class="text-[hsl(var(--accent))] hover:underline">Commission Session &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

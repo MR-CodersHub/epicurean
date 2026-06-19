@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capabilities Matrix | Epicurean Engineering Ecosystem</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ HERO -->
+    <section class="py-20 lg:py-28 text-center bg-gradient-to-b from-[hsl(var(--secondary))]/30 to-transparent" aria-labelledby="experiences-hero-title">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">// BESPOKE CULINARY EVENTS</span>
+        <h1 id="experiences-hero-title" class="font-serif text-4xl font-bold tracking-tight sm:text-6xl">Unforgettable Dining Experiences.</h1>
+        <p class="text-base text-[hsl(var(--muted-foreground))] max-w-2xl mx-auto leading-relaxed font-sans">
+          Whether you are hosting an intimate anniversary dinner, a vibrant family gathering, or a high-profile corporate gala, our artisan chefs curate perfect moments around your table.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2️⃣ EXPERIENCE CATEGORIES GRID -->
+    <section class="py-16" aria-label="Dining Experience Categories">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Card 1 -->
+          <div class="border border-[hsl(var(--border))] rounded-xl p-0 overflow-hidden bg-[hsl(var(--card))] group hover:border-[hsl(var(--accent))] transition-colors shadow-sm">
+            <div class="h-48 bg-[hsl(var(--secondary))] overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=1470&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Intimate Dining">
+            </div>
+            <div class="p-8 space-y-4">
+              <h3 class="text-xl font-bold font-serif">Intimate Dinners</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Perfect for anniversaries or small gatherings. A deeply personal 5-course tasting menu crafted exclusively for 2 to 6 guests, complete with wine pairings and ambient styling.</p> 
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="border border-[hsl(var(--border))] rounded-xl p-0 overflow-hidden bg-[hsl(var(--card))] group hover:border-[hsl(var(--accent))] transition-colors shadow-sm">
+            <div class="h-48 bg-[hsl(var(--secondary))] overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?q=80&w=1374&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Corporate Galas">
+            </div>
+            <div class="p-8 space-y-4">
+              <h3 class="text-xl font-bold font-serif">Corporate Galas</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Impress your clients and executives. We provide full-scale catering logic, featuring live chef stations, premium canapés, and flawless execution for up to 50 guests.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="border border-[hsl(var(--border))] rounded-xl p-0 overflow-hidden bg-[hsl(var(--card))] group hover:border-[hsl(var(--accent))] transition-colors shadow-sm">
+            <div class="h-48 bg-[hsl(var(--secondary))] overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1470&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Interactive Omakase">
+            </div>
+            <div class="p-8 space-y-4">
+              <h3 class="text-xl font-bold font-serif">Interactive Omakase</h3>
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Watch the master at work. Transform your kitchen island into an exclusive sushi bar, featuring highly localized seasonal flights and rare imported ingredients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ HOW IT WORKS -->
+    <section class="py-20" aria-labelledby="process-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 id="process-title" class="font-serif text-3xl font-bold text-center mb-16">The Epicurean Process</h2>
+        
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-4">
+          <div class="space-y-3 relative group">
+            <div class="text-5xl font-mono font-extrabold text-[hsl(var(--accent))]/20 group-hover:text-[hsl(var(--accent))]/40 transition-colors">01</div>
+            <h4 class="text-base font-bold">Consultation</h4>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Tell us your vision, dietary preferences, and event logistics through our seamless booking portal.</p>
+          </div>
+          <div class="space-y-3 relative group">
+            <div class="text-5xl font-mono font-extrabold text-[hsl(var(--accent))]/20 group-hover:text-[hsl(var(--accent))]/40 transition-colors">02</div>
+            <h4 class="text-base font-bold">Chef Matching</h4>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Choose from our roster of Michelin-trained artisans, or let us pair you with the perfect culinary match.</p>
+          </div>
+          <div class="space-y-3 relative group">
+            <div class="text-5xl font-mono font-extrabold text-[hsl(var(--accent))]/20 group-hover:text-[hsl(var(--accent))]/40 transition-colors">03</div>
+            <h4 class="text-base font-bold">Ingredient Sourcing</h4>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">Your chef sources the finest, organic, and seasonal ingredients from local markets on the day of the event.</p>
+          </div>
+          <div class="space-y-3 relative group">
+            <div class="text-5xl font-mono font-extrabold text-[hsl(var(--accent))]/20 group-hover:text-[hsl(var(--accent))]/40 transition-colors">04</div>
+            <h4 class="text-base font-bold">The Experience</h4>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">The chef prepares, serves, and explains each course. Afterwards, your kitchen is left completely spotless.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ CTA -->
+    <section class="py-20 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] text-center">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-6">
+        <h2 class="font-serif text-3xl font-bold sm:text-5xl">Ready to Host Your Masterpiece?</h2>
+        <p class="text-sm opacity-80 max-w-lg mx-auto font-sans">Elevate your next event. Reserve your date and let our artisans handle every detail.</p>
+        <div class="pt-4">
+          <a href="booking.html" class="inline-flex w-full sm:w-auto items-center justify-center rounded-md bg-[hsl(var(--accent))] text-[hsl(var(--accent-foreground))] px-8 py-4 text-xs font-bold tracking-wider uppercase shadow-md hover:opacity-90 transition-all">Book Your Chef &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

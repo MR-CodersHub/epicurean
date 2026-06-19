@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Deep Dive | Epicurean Engine</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ HERO -->
+    <section class="py-24 bg-gradient-to-b from-[hsl(var(--secondary))]/20 to-transparent text-center" aria-labelledby="menus-hero-title">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">// CULINARY REPERTOIRE</span>
+        <h1 id="menus-hero-title" class="font-serif text-4xl font-bold sm:text-6xl tracking-tight">Seasonal Tasting Menus</h1>
+        <p class="text-sm text-[hsl(var(--muted-foreground))] max-w-xl mx-auto leading-relaxed">
+          Explore our sample flights. Every menu is highly customizable to your dietary requirements and is designed around what is currently thriving at local organic farms.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2️⃣ MENU DISPLAYS -->
+    <section class="py-16" aria-label="Sample Menus">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-24">
+        
+        <!-- Menu 1: Modern Indian -->
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-5 space-y-6">
+            <h2 class="font-serif text-3xl font-bold">The Monsoon Flight</h2>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed font-sans">
+              A 5-course progressive Indian tasting menu designed to highlight the rich, earthy flavors of the late summer harvest. Featuring charcoal-smoked spices and tender, slow-cooked proteins.
+            </p>
+            <div class="pt-4 border-t border-[hsl(var(--border))]">
+              <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">Curated by Chef Arun M.</span>
+            </div>
+          </div>
+          <div class="lg:col-span-7 bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl p-8 lg:p-12 space-y-8 shadow-sm">
+            <div class="text-center pb-6 border-b border-[hsl(var(--border))]">
+              <h3 class="font-serif text-xl italic">Sample Menu</h3>
+            </div>
+            <div class="space-y-6 font-sans">
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Amuse-Bouche</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Spherified Mango Rasam, Tamarind Dust</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">First Course</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Charred Heirloom Tomatoes, Stracciatella, Curry Leaf Oil</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Main Course</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">24-Hour Sous Vide Lamb Shank, Saffron Risotto, Rogan Josh Glaze</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Dessert</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Deconstructed Rasmalai, Pistachio Sponge, Rose Caviar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: French Coastal -->
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 items-center lg:flex-row-reverse">
+          <div class="lg:col-span-5 lg:order-last space-y-6">
+            <h2 class="font-serif text-3xl font-bold">Riviera Sunset</h2>
+            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed font-sans">
+              A classical Mediterranean showcase leaning heavily on fresh, day-boat seafood and bright, acidic citrus notes. Perfect for elegant summer evenings.
+            </p>
+            <div class="pt-4 border-t border-[hsl(var(--border))]">
+              <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">Curated by Chef Elena R.</span>
+            </div>
+          </div>
+          <div class="lg:col-span-7 bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl p-8 lg:p-12 space-y-8 shadow-sm">
+            <div class="text-center pb-6 border-b border-[hsl(var(--border))]">
+              <h3 class="font-serif text-xl italic">Sample Menu</h3>
+            </div>
+            <div class="space-y-6 font-sans">
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Amuse-Bouche</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Oyster on the Half Shell, Champagne Mignonette</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">First Course</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Diver Scallop Crudo, Blood Orange, Fennel Fronds, Olive Oil Snow</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Main Course</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Pan-Seared Halibut, Asparagus Purée, Beurre Blanc, Pomme Fondant</p>
+              </div>
+              <div class="text-center">
+                <h4 class="font-bold tracking-wide uppercase text-sm">Dessert</h4>
+                <p class="text-[hsl(var(--muted-foreground))] text-sm mt-1">Meyer Lemon Tart, Torched Meringue, Basil Sorbet</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3️⃣ WINE PAIRINGS -->
+    <section class="py-20 bg-[hsl(var(--secondary))]/10 border-y border-[hsl(var(--border))]" aria-labelledby="wine-title">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-8">
+        <h2 id="wine-title" class="font-serif text-3xl font-bold">Sommelier Pairing Allocations</h2>
+        <p class="text-sm text-[hsl(var(--muted-foreground))] max-w-2xl mx-auto leading-relaxed">
+          Enhance any tasting menu with our tiered sommelier pairings. From dynamic access to secured private cellars, to organic natural wine flights, we handle the sourcing and pouring.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs max-w-2xl mx-auto">
+          <div class="p-6 border border-[hsl(var(--border))] rounded-lg bg-[hsl(var(--card))]">
+            <span class="block text-xl font-bold text-[hsl(var(--foreground))] mb-2">Heritage Flight</span>
+            <span class="text-[hsl(var(--muted-foreground))] leading-normal block">Classical European estates and grand crus. (+$150/person)</span>
+          </div>
+          <div class="p-6 border border-[hsl(var(--border))] rounded-lg bg-[hsl(var(--card))]">
+            <span class="block text-xl font-bold text-[hsl(var(--foreground))] mb-2">Discovery Flight</span>
+            <span class="text-[hsl(var(--muted-foreground))] leading-normal block">Avant-garde natural and bio-dynamic pours. (+$85/person)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ CTA -->
+    <section class="py-16 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] text-center">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <h3 class="font-serif text-2xl font-bold">Customize Your Perfect Menu</h3>
+        <p class="text-xs opacity-80 max-w-md mx-auto">Work directly with your selected chef to iterate on these sample flights until the menu perfectly reflects your palate.</p>
+        <div class="pt-4 flex justify-center gap-4">
+          <a href="booking.html" class="rounded-md bg-[hsl(var(--accent))] text-[hsl(var(--accent-foreground))] px-8 py-4 text-xs font-bold uppercase tracking-wider shadow-md hover:opacity-90 transition-all">Start Your Booking</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

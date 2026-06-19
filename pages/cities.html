@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Deep Dive | Epicurean Engine</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ HERO -->
+    <section class="py-24 bg-gradient-to-b from-[hsl(var(--secondary))]/20 to-transparent text-center" aria-labelledby="cities-hero-title">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <span class="text-xs font-mono font-bold uppercase tracking-widest text-[hsl(var(--accent))]">// OUR LOCATIONS</span>
+        <h1 id="cities-hero-title" class="font-serif text-4xl font-bold sm:text-6xl tracking-tight">Cities We Serve</h1>
+        <p class="text-sm text-[hsl(var(--muted-foreground))] max-w-xl mx-auto leading-relaxed">
+          Epicurean currently operates in select metropolitan regions, partnering directly with localized, organic micro-farms in each city to guarantee zero-mile ingredient sourcing.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2️⃣ CITIES GRID -->
+    <section class="py-16" aria-label="Available Cities">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Bengaluru -->
+          <div class="group relative overflow-hidden rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] shadow-sm hover:border-[hsl(var(--accent))] transition-colors">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?q=80&w=1400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Bengaluru Cityscape">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <h3 class="font-serif text-3xl font-bold text-white">Bengaluru</h3>
+                <p class="text-xs font-mono text-[hsl(var(--accent))] uppercase tracking-wider mt-1">Headquarters</p>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">
+                Our flagship operation. Sourcing directly from the fertile micro-farms of Nandi Hills, bringing fresh, pesticide-free produce to your table in under 12 hours.
+              </p>
+              <ul class="text-xs font-mono space-y-2 text-[hsl(var(--foreground))]">
+                <li class="flex items-center gap-2">✓ 15 Active Artisans</li>
+                <li class="flex items-center gap-2">✓ Full Sommelier Access</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Mumbai -->
+          <div class="group relative overflow-hidden rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] shadow-sm hover:border-[hsl(var(--accent))] transition-colors">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1567157577867-05ccb1388e66?q=80&w=1400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Mumbai Cityscape">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <h3 class="font-serif text-3xl font-bold text-white">Mumbai</h3>
+                <p class="text-xs font-mono text-[hsl(var(--accent))] uppercase tracking-wider mt-1">Coastal Hub</p>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">
+                Focusing on exquisite coastal ingredients. Our Mumbai chefs have exclusive access to day-boat catches and premium imported truffle networks.
+              </p>
+              <ul class="text-xs font-mono space-y-2 text-[hsl(var(--foreground))]">
+                <li class="flex items-center gap-2">✓ 8 Active Artisans</li>
+                <li class="flex items-center gap-2">✓ Premium Seafood Access</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Delhi NCR -->
+          <div class="group relative overflow-hidden rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] shadow-sm hover:border-[hsl(var(--accent))] transition-colors">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1400&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Delhi Cityscape">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <h3 class="font-serif text-3xl font-bold text-white">Delhi NCR</h3>
+                <p class="text-xs font-mono text-[hsl(var(--accent))] uppercase tracking-wider mt-1">Heritage Hub</p>
+              </div>
+            </div>
+            <div class="p-6 space-y-4">
+              <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed">
+                Combining historical Mughal flavors with progressive fine dining. Servicing Gurugram, Noida, and South Delhi with absolute precision.
+              </p>
+              <ul class="text-xs font-mono space-y-2 text-[hsl(var(--foreground))]">
+                <li class="flex items-center gap-2">✓ 12 Active Artisans</li>
+                <li class="flex items-center gap-2">✓ Large Event Staging</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ UPCOMING LOCATIONS -->
+    <section class="py-20 bg-[hsl(var(--secondary))]/10 border-y border-[hsl(var(--border))]" aria-labelledby="upcoming-title">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-8">
+        <h2 id="upcoming-title" class="font-serif text-3xl font-bold">Expansion Roadmap</h2>
+        <p class="text-sm text-[hsl(var(--muted-foreground))] max-w-2xl mx-auto leading-relaxed">
+          We are slowly expanding our network, ensuring that our rigorous quality standards and supply chain logistics are perfectly established before launching in new territories.
+        </p>
+        <div class="grid grid-cols-2 gap-4 font-mono text-xs max-w-xl mx-auto">
+          <div class="p-6 border border-[hsl(var(--border))] border-dashed rounded bg-transparent text-[hsl(var(--muted-foreground))]">
+            <span class="block text-xl font-bold text-[hsl(var(--foreground))] opacity-50 mb-1">Goa</span>
+            <span>Q4 2026</span>
+          </div>
+          <div class="p-6 border border-[hsl(var(--border))] border-dashed rounded bg-transparent text-[hsl(var(--muted-foreground))]">
+            <span class="block text-xl font-bold text-[hsl(var(--foreground))] opacity-50 mb-1">Hyderabad</span>
+            <span>Q1 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ CTA -->
+    <section class="py-16 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] text-center">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <h3 class="font-serif text-2xl font-bold">Is Your City Listed?</h3>
+        <p class="text-xs opacity-80 max-w-md mx-auto">Start planning your next unforgettable culinary event with our local artisans today.</p>
+        <div class="pt-4">
+          <a href="booking.html" class="inline-block w-full sm:w-auto rounded-md bg-[hsl(var(--accent))] text-[hsl(var(--accent-foreground))] px-8 py-4 text-xs font-bold uppercase tracking-wider shadow-md hover:opacity-90 transition-all">Select Your City &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

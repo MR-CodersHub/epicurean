@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commission Private Dining Session | Epicurean Engine</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand-logo.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="bg-[hsl(var(--background))] text-[hsl(var(--foreground))] antialiased transition-colors duration-300">
+
+  <!-- 🧭 NAVIGATION -->
+  <div id="navbar"></div>
+
+  <main id="main-content">
+    <!-- 1️⃣ HERO TITLE LAYER -->
+    <section class="py-12 bg-gradient-to-b from-[hsl(var(--secondary))]/30 to-transparent text-center"
+      aria-labelledby="booking-engine-title">
+      <div class="mx-auto max-w-3xl px-4 space-y-2">
+        <h1 id="booking-engine-title" class="font-serif text-3xl font-bold sm:text-5xl">Commission Session Token</h1>
+        <p class="text-xs text-[hsl(var(--muted-foreground))] font-sans max-w-lg mx-auto">Configure your structural
+          parameters below to synchronize culinary deployment assets perfectly.</p>
+      </div>
+    </section>
+
+    <!-- 2️⃣ INTERACTIVE BOOKING DISPATCH SYSTEM MATRIX -->
+    <section class="py-12" aria-label="Session Configurator Control Grid">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
+
+          <!-- Column A: Configuration Interface Inputs Form -->
+          <form id="session-allocation-form"
+            class="lg:col-span-8 bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl p-6 sm:p-8 space-y-10 shadow-sm"
+            onsubmit="event.preventDefault();">
+
+            <!-- Step 01: Location & Logistics -->
+            <div class="space-y-6">
+              <div class="flex items-center gap-3 border-b border-[hsl(var(--border))] pb-2">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[hsl(var(--accent))] text-[11px] font-mono font-bold text-[hsl(var(--accent-foreground))]">01</span>
+                <h3 class="text-lg font-serif font-bold">Location & Logistics</h3>
+              </div>
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                <div class="space-y-1.5">
+                  <label class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]" for="booking-city">City</label>
+                  <select id="booking-city" required class="input-field cursor-pointer">
+                    <option value="" disabled selected>Select your city</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Delhi">Delhi</option>
+                  </select>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]" for="booking-date">Execution Date</label>
+                  <input type="date" id="booking-date" required class="input-field">
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]" for="booking-time">Time Slot</label>
+                  <select id="booking-time" required class="input-field cursor-pointer">
+                    <option value="" disabled selected>Select time slot</option>
+                    <option value="Lunch (12:00 PM - 3:00 PM)">Lunch (12:00 PM - 3:00 PM)</option>
+                    <option value="Dinner (7:00 PM - 11:00 PM)">Dinner (7:00 PM - 11:00 PM)</option>
+                  </select>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]" for="booking-patrons">Number of Guests</label>
+                  <input type="number" id="booking-patrons" min="1" max="100" placeholder="6" required class="input-field">
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 02: Culinary Profile -->
+            <div class="space-y-6">
+              <div class="flex items-center gap-3 border-b border-[hsl(var(--border))] pb-2">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[hsl(var(--accent))] text-[11px] font-mono font-bold text-[hsl(var(--accent-foreground))]">02</span>
+                <h3 class="text-lg font-serif font-bold">Culinary Preference</h3>
+              </div>
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-3 font-mono text-xs">
+                <label class="border border-[hsl(var(--border))] p-4 rounded-lg bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer block relative transition-colors selection-card has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="cuisine-tier" value="Modern Indian" checked class="absolute top-3 right-3 accent-[hsl(var(--accent))] cuisine-radio w-4 h-4">
+                  <span class="font-bold block text-[hsl(var(--foreground))] mb-1 text-sm font-sans">Modern Indian</span>
+                  <span class="text-[10px] text-[hsl(var(--muted-foreground))] leading-normal block">Progressive local flavors.</span>
+                </label>
+                <label class="border border-[hsl(var(--border))] p-4 rounded-lg bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer block relative transition-colors selection-card has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="cuisine-tier" value="French Coastal" class="absolute top-3 right-3 accent-[hsl(var(--accent))] cuisine-radio w-4 h-4">
+                  <span class="font-bold block text-[hsl(var(--foreground))] mb-1 text-sm font-sans">French Coastal</span>
+                  <span class="text-[10px] text-[hsl(var(--muted-foreground))] leading-normal block">Classical European legacy.</span>
+                </label>
+                <label class="border border-[hsl(var(--border))] p-4 rounded-lg bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer block relative transition-colors selection-card has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="cuisine-tier" value="Omakase & Sushi" class="absolute top-3 right-3 accent-[hsl(var(--accent))] cuisine-radio w-4 h-4">
+                  <span class="font-bold block text-[hsl(var(--foreground))] mb-1 text-sm font-sans">Omakase</span>
+                  <span class="text-[10px] text-[hsl(var(--muted-foreground))] leading-normal block">Seasonal sushi flights.</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 03: Chef Selection -->
+            <div class="space-y-6">
+              <div class="flex items-center gap-3 border-b border-[hsl(var(--border))] pb-2">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[hsl(var(--accent))] text-[11px] font-mono font-bold text-[hsl(var(--accent-foreground))]">03</span>
+                <h3 class="text-lg font-serif font-bold">Chef Selection</h3>
+              </div>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                
+                <!-- Chef Card 1 -->
+                <label class="border border-[hsl(var(--border))] rounded-xl bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer flex flex-col relative transition-all overflow-hidden selection-card chef-card has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="chef-selection" value="Chef Arun M." checked class="absolute top-3 right-3 z-10 accent-[hsl(var(--accent))] chef-radio w-4 h-4">
+                  <div class="flex items-center gap-4 p-4 border-b border-[hsl(var(--border))]">
+                    <div class="h-16 w-16 rounded-full overflow-hidden shrink-0 bg-[hsl(var(--secondary))]">
+                      <img src="../assets/images/dp1.jpg" alt="Chef Arun" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm">Chef Arun M.</h4>
+                      <p class="text-[10px] uppercase font-mono tracking-wider text-[hsl(var(--accent))]">Modern Indian</p>
+                      <div class="flex items-center gap-1 mt-1 text-[10px] text-[hsl(var(--muted-foreground))]">
+                        <span class="flex items-center text-yellow-500">★ 4.9</span>
+                        <span>•</span>
+                        <span>15 Yrs Exp</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-3 bg-[hsl(var(--secondary))]/10 flex justify-between items-center text-[10px] font-mono uppercase">
+                    <span class="text-[hsl(var(--muted-foreground))]">Availability:</span>
+                    <span class="text-green-500 font-bold flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-green-500 block"></span> High</span>
+                  </div>
+                </label>
+
+                <!-- Chef Card 2 -->
+                <label class="border border-[hsl(var(--border))] rounded-xl bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer flex flex-col relative transition-all overflow-hidden selection-card chef-card has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="chef-selection" value="Chef Elena R." class="absolute top-3 right-3 z-10 accent-[hsl(var(--accent))] chef-radio w-4 h-4">
+                  <div class="flex items-center gap-4 p-4 border-b border-[hsl(var(--border))]">
+                    <div class="h-16 w-16 rounded-full overflow-hidden shrink-0 bg-[hsl(var(--secondary))]">
+                      <img src="../assets/images/chef-elena.jpg" alt="Chef Elena" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm">Chef Elena R.</h4>
+                      <p class="text-[10px] uppercase font-mono tracking-wider text-[hsl(var(--accent))]">French Coastal</p>
+                      <div class="flex items-center gap-1 mt-1 text-[10px] text-[hsl(var(--muted-foreground))]">
+                        <span class="flex items-center text-yellow-500">★ 5.0</span>
+                        <span>•</span>
+                        <span>12 Yrs Exp</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="p-3 bg-[hsl(var(--secondary))]/10 flex justify-between items-center text-[10px] font-mono uppercase">
+                    <span class="text-[hsl(var(--muted-foreground))]">Availability:</span>
+                    <span class="text-orange-500 font-bold flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-orange-500 block"></span> Limited</span>
+                  </div>
+                </label>
+
+                <!-- Chef Card 3: Any Available -->
+                <label class="border border-[hsl(var(--border))] rounded-xl bg-[hsl(var(--background))] hover:border-[hsl(var(--accent))] cursor-pointer flex flex-col relative transition-all overflow-hidden selection-card chef-card sm:col-span-2 has-[:checked]:border-[hsl(var(--accent))] has-[:checked]:ring-1 has-[:checked]:ring-[hsl(var(--accent))]">
+                  <input type="radio" name="chef-selection" value="Best Available Artisan" class="absolute top-3 right-3 z-10 accent-[hsl(var(--accent))] chef-radio w-4 h-4">
+                  <div class="flex items-center gap-4 p-4">
+                    <div class="h-12 w-12 rounded-full bg-[hsl(var(--secondary))] flex items-center justify-center shrink-0">
+                      <svg class="h-6 w-6 text-[hsl(var(--muted-foreground))]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm">Assign Best Available Artisan</h4>
+                      <p class="text-[10px] uppercase font-mono tracking-wider text-[hsl(var(--muted-foreground))] mt-1">Let our operations desk select the perfect match for your date and cuisine.</p>
+                    </div>
+                  </div>
+                </label>
+
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="pt-4 border-t border-[hsl(var(--border))]">
+              <button type="submit" class="btn-primary w-full py-4 text-xs tracking-wider uppercase font-bold">Confirm & Lock Session</button>
+            </div>
+          </form>
+
+          <!-- Column B: Programmatic Summary Ledger Block -->
+          <div
+            class="lg:col-span-4 bg-[hsl(var(--secondary))]/20 border border-[hsl(var(--border))] rounded-xl p-6 space-y-6 sticky top-24">
+            <h3 class="font-serif text-lg font-bold">Booking Summary</h3>
+            <hr class="border-[hsl(var(--border))]">
+
+            <div class="space-y-4 font-sans text-sm">
+              <div class="flex flex-col gap-1">
+                <span class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]">Location & Time</span>
+                <span id="summary-city" class="font-bold">Pending City</span>
+                <span id="summary-datetime" class="text-[hsl(var(--muted-foreground))] text-xs">Date & Time Pending</span>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <span class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]">Event Details</span>
+                <span id="summary-guests" class="font-bold">6 Patrons</span>
+                <span id="summary-cuisine" class="text-[hsl(var(--muted-foreground))] text-xs">Modern Indian</span>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <span class="text-[10px] font-mono uppercase tracking-wider text-[hsl(var(--muted-foreground))]">Assigned Artisan</span>
+                <span id="summary-chef" class="font-bold text-[hsl(var(--accent))]">Chef Arun M.</span>
+              </div>
+            </div>
+
+            <hr class="border-[hsl(var(--border))] border-dashed">
+            
+            <!-- Pricing breakdown -->
+            <div class="space-y-3 font-mono text-xs">
+              <div class="flex justify-between">
+                <span class="text-[hsl(var(--muted-foreground))]">Base Dispatch Unit:</span>
+                <span id="ledger-base">$320.00</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-[hsl(var(--muted-foreground))]">Artisan Sifting Fee:</span>
+                <span id="ledger-artisan">$100.00</span>
+              </div>
+              <div class="flex justify-between font-bold text-sm font-sans pt-2 border-t border-[hsl(var(--border))] mt-2">
+                <span>Estimated Target Total:</span>
+                <span id="ledger-total" class="text-[hsl(var(--accent))]">$420.00</span>
+              </div>
+            </div>
+
+            <blockquote
+              class="text-[10px] text-[hsl(var(--muted-foreground))] leading-relaxed border-l-2 border-[hsl(var(--accent))] pl-3 italic mt-4">
+              Final verification structures change dynamically based on seasonal adjustments and final
+              artisan placement configurations inside your region.
+            </blockquote>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3️⃣ PLATFORM GUARANTEE SLA CRITERIA -->
+    <section class="py-16 border-t border-[hsl(var(--border))] bg-[hsl(var(--card))]"
+      aria-label="Operational Pledges">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 sm:grid-cols-3 text-center">
+          <div class="space-y-2">
+            <h4 class="text-sm font-bold font-serif">100% Sourcing Clearance</h4>
+            <p class="text-xs text-[hsl(var(--muted-foreground))] max-w-xs mx-auto">We secure provisions
+              through clean organic loops, discarding any batch missing certification validation.</p>
+          </div>
+          <div class="space-y-2">
+            <h4 class="text-sm font-bold font-serif">Absolute Sanitization Restoration</h4>
+            <p class="text-xs text-[hsl(var(--muted-foreground))] max-w-xs mx-auto">Your domestic kitchen
+              footprints are thoroughly detailed, treated, and completely reset to baseline parameters
+              post-operation.</p>
+          </div>
+          <div class="space-y-2">
+            <h4 class="text-sm font-bold font-serif">Emergency Roster Redundancy</h4>
+            <p class="text-xs text-[hsl(var(--muted-foreground))] max-w-xs mx-auto">If an assigned operator
+              experiences system latency or failure nodes, a secondary equal tier artisan replaces them
+              immediately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ SOCIAL PROOF PATRON VALIDATION MOCK CORES -->
+    <section class="py-16 border-t border-[hsl(var(--border))] bg-[hsl(var(--secondary))]/10"
+      aria-labelledby="testimonial-title">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <h2 id="testimonial-title" class="font-serif text-xl font-bold italic">"The automated ingredient
+          isolation checks saved our corporate luncheon. Flawless planning logic execution down to the
+          millimeter."</h2>
+        <p class="text-xs font-mono tracking-widest text-[hsl(var(--accent))] uppercase">— Operations
+          Director, Global Syndicate Network</p>
+      </div>
+    </section>
+
+    <!-- 5️⃣ DISPATCH STAGING ANCHOR ESCALATION FOOTER -->
+    <section class="py-16 bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] text-center">
+      <div class="mx-auto max-w-3xl px-4 space-y-4">
+        <h3 class="font-serif text-2xl font-bold">Need Custom High-Volume Contract Node Licensing?</h3>
+        <p class="text-xs opacity-80 max-w-md mx-auto">For events with structural parameters exceeding 100
+          patrons, coordinate your deployment specifications directly via our architecture desk.</p>
+        <div class="pt-2">
+          <a href="contact.html"
+            class="inline-flex items-center justify-center rounded-md bg-[hsl(var(--background))] text-[hsl(var(--foreground))] px-6 py-3 text-xs font-bold uppercase tracking-wider shadow-sm hover:bg-[hsl(var(--secondary))] transition-colors">Route
+            to Systems Sales Team</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+
+  </main>
+
+  <!-- Success Modal -->
+  <div id="success-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm transition-opacity">
+    <div
+      class="bg-[hsl(var(--card))] border border-[hsl(var(--border))] rounded-xl p-8 max-w-md w-full mx-4 shadow-2xl transform scale-95 opacity-0 transition-all duration-300"
+      id="modal-content">
+      <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 dark:bg-green-900/30 mb-4">
+        <svg class="h-6 w-6 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+      </div>
+      <h3 class="text-xl font-serif font-bold text-center mb-2">Session Locked Successfully</h3>
+      <p class="text-sm text-[hsl(var(--muted-foreground))] text-center mb-6">Your parameters have been
+        synchronized with our operations desk. A logistical coordinator will reach out shortly.</p>
+      <button id="close-modal" class="btn-primary w-full py-3 text-xs tracking-wider uppercase">Return to
+        Dashboard</button>
+    </div>
+  </div>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const patronsInput = document.getElementById('booking-patrons');
+      const citySelect = document.getElementById('booking-city');
+      const dateInput = document.getElementById('booking-date');
+      const timeSelect = document.getElementById('booking-time');
+      const cuisineRadios = document.querySelectorAll('.cuisine-radio');
+      const chefRadios = document.querySelectorAll('.chef-radio');
+      
+      const summaryCity = document.getElementById('summary-city');
+      const summaryDateTime = document.getElementById('summary-datetime');
+      const summaryGuests = document.getElementById('summary-guests');
+      const summaryCuisine = document.getElementById('summary-cuisine');
+      const summaryChef = document.getElementById('summary-chef');
+
+      const baseSpan = document.getElementById('ledger-base');
+      const artisanSpan = document.getElementById('ledger-artisan');
+      const totalSpan = document.getElementById('ledger-total');
+      
+      const form = document.getElementById('session-allocation-form');
+      const modal = document.getElementById('success-modal');
+      const modalContent = document.getElementById('modal-content');
+      const closeModal = document.getElementById('close-modal');
+
+      function updateSummary() {
+        // Location & Time
+        summaryCity.textContent = citySelect && citySelect.value ? citySelect.value : "Pending City";
+        
+        const dateVal = dateInput && dateInput.value ? new Date(dateInput.value).toLocaleDateString() : "Date Pending";
+        const timeVal = timeSelect && timeSelect.value ? timeSelect.value : "Time Pending";
+        summaryDateTime.textContent = `${dateVal} | ${timeVal}`;
+
+        // Event Details
+        const patrons = patronsInput && parseInt(patronsInput.value) ? parseInt(patronsInput.value) : 6;
+        summaryGuests.textContent = `${patrons} Patrons`;
+
+        const selectedCuisine = document.querySelector('.cuisine-radio:checked');
+        summaryCuisine.textContent = selectedCuisine ? selectedCuisine.value : "Pending Cuisine";
+
+        // Assigned Artisan
+        const selectedChef = document.querySelector('.chef-radio:checked');
+        summaryChef.textContent = selectedChef ? selectedChef.value : "Pending Artisan";
+
+        // Pricing Logic
+        let baseFee = 320 + (patrons > 6 ? (patrons - 6) * 50 : 0);
+
+        let artisanFee = 100; // Default Modern Indian
+        if (selectedCuisine && selectedCuisine.value === 'French Coastal') artisanFee = 50;
+        else if (selectedCuisine && selectedCuisine.value === 'Omakase & Sushi') artisanFee = 75;
+
+        if (selectedChef && selectedChef.value === 'Chef Elena R.') artisanFee += 25;
+
+        const total = baseFee + artisanFee;
+
+        if(baseSpan) baseSpan.textContent = '$' + baseFee.toFixed(2);
+        if(artisanSpan) artisanSpan.textContent = '$' + artisanFee.toFixed(2);
+        if(totalSpan) totalSpan.textContent = '$' + total.toFixed(2);
+      }
+
+      // Event Listeners
+      if (patronsInput) {
+        patronsInput.addEventListener('input', updateSummary);
+        if (!patronsInput.value) patronsInput.value = 6;
+      }
+      if (citySelect) citySelect.addEventListener('change', updateSummary);
+      if (dateInput) dateInput.addEventListener('change', updateSummary);
+      if (timeSelect) timeSelect.addEventListener('change', updateSummary);
+      
+      cuisineRadios.forEach(radio => radio.addEventListener('change', updateSummary));
+      chefRadios.forEach(radio => radio.addEventListener('change', updateSummary));
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (modal) {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+              if (modalContent) {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+              }
+            }, 10);
+          }
+        });
+      }
+
+      if (closeModal) {
+        closeModal.addEventListener('click', () => {
+          if (modalContent && modal) {
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+              modal.classList.add('hidden');
+              modal.classList.remove('flex');
+              if (form) form.reset();
+              updateSummary();
+            }, 300);
+          }
+        });
+      }
+
+      updateSummary(); // Initial calculation
+    });
+  </script>
+</body>
+
+</html>
